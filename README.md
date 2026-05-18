@@ -1,7 +1,7 @@
 # VideoRLVR
 
 <div align="center" style="line-height: 1; margin-top: 16px;">
-  <a href="#"><img src="https://img.shields.io/badge/Paper-B31B1B?logo=arXiv&logoColor=white" alt="Paper"></a>
+  <a href="https://arxiv.org/abs/2605.15458"><img src="https://img.shields.io/badge/Paper-B31B1B?logo=arXiv&logoColor=white" alt="Paper"></a>
   <a href="https://darthzhu.github.io/VideoRLVR-page/"><img src="https://img.shields.io/badge/Project%20Page-4285F4?logo=GoogleChrome&logoColor=white" alt="Website"></a>
   <a href="https://hf.co/collections/DarthZhu/videorlvr"><img src="https://img.shields.io/badge/Models%20&%20Data-FFCC4D?logo=huggingface&logoColor=white"></a>
 </div>
@@ -183,10 +183,10 @@ If this code or the VideoRLVR recipe is useful for your research, please cite
 the paper.
 
 ```bibtex
-@misc{videorlvr2026,
-  title={Video Models Can Reason with Verifiable Rewards},
-  author={Anonymous},
-  journal={arxiv},
+@article{zhu2026video,
+  title={Video Models Can Reason with Verifiable Rewards}, 
+  author={Tinghui Zhu and Sheng Zhang and James Y. Huang and Selena Song and Xiaofei Wen and Yuankai Li and Hoifung Poon and Muhao Chen},
+  journal={arXiv preprint arXiv:2605.15458},
   year={2026}
 }
 ```
