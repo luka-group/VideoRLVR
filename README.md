@@ -1,15 +1,15 @@
 # VideoRLVR
 
 <div align="center" style="line-height: 1; margin-top: 16px;">
-  <a href="https://arxiv.org/abs/2605.15458"><img src="https://img.shields.io/badge/Paper-B31B1B?logo=arXiv&logoColor=white" alt="Paper"></a>
-  <a href="https://darthzhu.github.io/VideoRLVR-page/"><img src="https://img.shields.io/badge/Project%20Page-4285F4?logo=GoogleChrome&logoColor=white" alt="Website"></a>
-  <a href="https://hf.co/collections/DarthZhu/videorlvr"><img src="https://img.shields.io/badge/Models%20&%20Data-FFCC4D?logo=huggingface&logoColor=white"></a>
+  <a href="https://arxiv.org/abs/2605.15458" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Paper-B31B1B?logo=arXiv&logoColor=white" alt="Paper"></a>
+  <a href="https://darthzhu.github.io/VideoRLVR-page/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Project%20Page-4285F4?logo=GoogleChrome&logoColor=white" alt="Website"></a>
+  <a href="https://hf.co/collections/DarthZhu/videorlvr" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Models%20&%20Data-FFCC4D?logo=huggingface&logoColor=white"></a>
 </div>
 
 ## Introduction
 
 VideoRLVR is an RL recipe for training video reasoning models with verifiable rewards.
-This repository contains the training code for fine-tuning and RL on Wan2.2-TI2V-5B with reasoning tasks including Maze, FlowFree, and Sokoban.
+This repository contains the training code for RLVR on Wan2.2-TI2V-5B with reasoning tasks including Maze, FlowFree, and Sokoban.
 
 ## Table of Contents
 
@@ -22,17 +22,17 @@ This repository contains the training code for fine-tuning and RL on Wan2.2-TI2V
   - [Runtime Configuration](#runtime-configuration)
   - [Dataset Format](#dataset-format)
   - [Run Training](#run-training)
-  - [Evaluation Helpers](#evaluation-helpers)
+  - [Evaluation](#evaluation)
   - [Citation](#citation)
 
 ## Resources
 
-All released models and datasets are organized in the [Huggingface collection](https://hf.co/collections/DarthZhu/videorlvr).
+All released models and datasets are organized in the <a href="https://hf.co/collections/DarthZhu/videorlvr" target="_blank" rel="noopener noreferrer">Huggingface collection</a>.
 
 | Type | Resource |
 | --- | --- |
-| Checkpoints | [SFT](https://huggingface.co/DarthZhu/VideoRLVR-Wan2.2-Base) [RLVR](https://huggingface.co/DarthZhu/VideoRLVR-Wan2.2) |
-| Datasets | [Train & Test](https://huggingface.co/datasets/DarthZhu/VideoRLVR-Data) |
+| Checkpoints | <a href="https://huggingface.co/DarthZhu/VideoRLVR-Wan2.2-Base" target="_blank" rel="noopener noreferrer">SFT</a>, <a href="https://huggingface.co/DarthZhu/VideoRLVR-Wan2.2" target="_blank" rel="noopener noreferrer">RLVR</a> |
+| Datasets | <a href="https://huggingface.co/datasets/DarthZhu/VideoRLVR-Data" target="_blank" rel="noopener noreferrer">Train & Test</a> |
 | Training backend | Vendored [`diffsynth/`](diffsynth/) package with [`training/train.py`](training/train.py) |
 
 ## Code Layout
@@ -166,7 +166,7 @@ All scripts use the same base training configuration unless edited directly:
 | Checkpoint save interval | `100` steps |
 
 
-## Evaluation Helpers
+## Evaluation
 
 Task-aware evaluation utilities live under `src/eval/`:
 
